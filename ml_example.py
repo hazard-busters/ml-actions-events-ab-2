@@ -28,3 +28,6 @@ accuracy = accuracy_score(y_test, y_pred)
 # Print the accuracy
 print ('Accuracy: ', round(accuracy*100, 2))
 
+# for development change
+print (' This statement will appear in the development branch only')
+
